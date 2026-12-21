@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Shehab Aljabrei 👋
 
-<!--
-**shehabaljabrei/shehabaljabrei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Student at Asia Pacific University (APU), Malaysia.
 
-Here are some ideas to get you started:
+Interested in software development, cloud computing, and data analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Currently pursuing a Bachelor's degree in Computer Science.
+- 💻 Building projects and developing my programming skills.
+- 🌱 Continuously learning new technologies.
+- 💼 Seeking an internship starting in May 2027.
+
+## Tech Stack
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## Areas of Interest
+
+- Software Development
+- Object-Oriented Programming
+- Cloud Computing
+- Computer Networking
+- Data Analysis
+
+## Certifications & Activities
+
+- IBM Agile Explorer
+- AWS Academy Cloud Security Builder
+- AWS Academy Cloud Security Foundations
+- Great Malaysia AI Hackathon 2025
+- Cisco Packet Tracer Competition
+
+## Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shehab-aljabrei-4bb1a53ab/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ztcd_8/)
